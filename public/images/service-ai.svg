@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="16" fill="#111118"/>
+  <!-- Automation workflow diagram -->
+  <!-- Node 1: Trigger -->
+  <rect x="80" y="260" width="120" height="80" rx="10" fill="#1a1a24" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="100" cy="285" r="8" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="116" y="280" width="60" height="10" rx="4" fill="#3b82f6" fill-opacity="0.4"/>
+  <rect x="96" y="305" width="88" height="8" rx="4" fill="#888899" fill-opacity="0.2"/>
+  <!-- Arrow 1 -->
+  <line x1="200" y1="300" x2="260" y2="300" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <polygon points="260,296 270,300 260,304" fill="#3b82f6" fill-opacity="0.4"/>
+  <!-- Node 2: Process -->
+  <rect x="270" y="260" width="120" height="80" rx="10" fill="#1a1a24" stroke="#7c3aed" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="290" cy="285" r="8" fill="#7c3aed" fill-opacity="0.3"/>
+  <rect x="306" y="280" width="64" height="10" rx="4" fill="#7c3aed" fill-opacity="0.4"/>
+  <rect x="286" y="305" width="88" height="8" rx="4" fill="#888899" fill-opacity="0.2"/>
+  <!-- Arrow 2 -->
+  <line x1="390" y1="300" x2="450" y2="300" stroke="#7c3aed" stroke-opacity="0.3" stroke-width="1.5"/>
+  <polygon points="450,296 460,300 450,304" fill="#7c3aed" fill-opacity="0.4"/>
+  <!-- Node 3: AI -->
+  <rect x="460" y="260" width="120" height="80" rx="10" fill="#1a1a24" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="480" cy="285" r="8" fill="#3b82f6" fill-opacity="0.3"/>
+  <rect x="496" y="280" width="48" height="10" rx="4" fill="#3b82f6" fill-opacity="0.4"/>
+  <rect x="476" y="305" width="88" height="8" rx="4" fill="#888899" fill-opacity="0.2"/>
+  <!-- Arrow 3 -->
+  <line x1="580" y1="300" x2="620" y2="300" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <polygon points="620,296 630,300 620,304" fill="#3b82f6" fill-opacity="0.4"/>
+  <!-- Node 4: Output -->
+  <rect x="630" y="260" width="120" height="80" rx="10" fill="#1a1a24" stroke="#28c840" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="650" cy="285" r="8" fill="#28c840" fill-opacity="0.3"/>
+  <rect x="666" y="280" width="56" height="10" rx="4" fill="#28c840" fill-opacity="0.4"/>
+  <rect x="646" y="305" width="88" height="8" rx="4" fill="#888899" fill-opacity="0.2"/>
+  <!-- Branch from AI node up -->
+  <line x1="520" y1="260" x2="520" y2="180" stroke="#7c3aed" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="460" y="130" width="120" height="50" rx="8" fill="#1a1a24" stroke="#7c3aed" stroke-opacity="0.15" stroke-width="1"/>
+  <rect x="476" y="148" width="72" height="8" rx="4" fill="#7c3aed" fill-opacity="0.3"/>
+  <!-- Branch from AI node down -->
+  <line x1="520" y1="340" x2="520" y2="420" stroke="#3b82f6" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="460" y="420" width="120" height="50" rx="8" fill="#1a1a24" stroke="#3b82f6" stroke-opacity="0.15" stroke-width="1"/>
+  <rect x="476" y="438" width="72" height="8" rx="4" fill="#3b82f6" fill-opacity="0.3"/>
+  <!-- Decorative dots -->
+  <circle cx="140" cy="140" r="4" fill="#3b82f6" fill-opacity="0.15"/>
+  <circle cx="320" cy="120" r="3" fill="#7c3aed" fill-opacity="0.12"/>
+  <circle cx="680" cy="160" r="5" fill="#3b82f6" fill-opacity="0.1"/>
+  <circle cx="160" cy="460" r="4" fill="#7c3aed" fill-opacity="0.12"/>
+  <circle cx="700" cy="450" r="3" fill="#3b82f6" fill-opacity="0.15"/>
+  <!-- Label -->
+  <text x="400" y="540" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#888899">AI &amp; Automation Workflow</text>
+  <text x="400" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#555566">Replace: /images/service-ai.svg</text>
+</svg>

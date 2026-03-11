@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0a0a0f"/>
+  <!-- Background glow -->
+  <circle cx="600" cy="315" r="300" fill="#3b82f6" fill-opacity="0.04"/>
+  <circle cx="600" cy="315" r="180" fill="#7c3aed" fill-opacity="0.03"/>
+  <!-- Logo / Brand -->
+  <text x="600" y="240" text-anchor="middle" font-family="system-ui, sans-serif" font-size="72" font-weight="700" fill="url(#og-text-gradient)">NeoNexus</text>
+  <!-- Tagline -->
+  <text x="600" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#ededed" fill-opacity="0.6">Innovations LLP</text>
+  <!-- Subtitle -->
+  <text x="600" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" fill="#888899">AI Automations · Full-Stack Solutions · Custom Products</text>
+  <!-- Accent line -->
+  <rect x="500" y="400" width="200" height="2" rx="1" fill="url(#og-line-gradient)"/>
+  <!-- URL -->
+  <text x="600" y="480" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#888899" fill-opacity="0.5">neonexus.in</text>
+  <!-- Decorative corners -->
+  <path d="M40 40 L40 80 M40 40 L80 40" stroke="#1e1e2e" stroke-width="2"/>
+  <path d="M1160 40 L1160 80 M1160 40 L1120 40" stroke="#1e1e2e" stroke-width="2"/>
+  <path d="M40 590 L40 550 M40 590 L80 590" stroke="#1e1e2e" stroke-width="2"/>
+  <path d="M1160 590 L1160 550 M1160 590 L1120 590" stroke="#1e1e2e" stroke-width="2"/>
+  <defs>
+    <linearGradient id="og-text-gradient" x1="400" y1="200" x2="800" y2="240">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="og-line-gradient" x1="500" y1="400" x2="700" y2="400">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

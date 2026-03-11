@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="16" fill="#111118"/>
+  <!-- Terminal/code style mockup -->
+  <rect x="80" y="50" width="640" height="500" rx="12" fill="#0a0a0f" stroke="#1e1e2e" stroke-width="1"/>
+  <rect x="80" y="50" width="640" height="40" rx="12" fill="#1a1a24"/>
+  <circle cx="104" cy="70" r="6" fill="#ff5f57"/>
+  <circle cx="124" cy="70" r="6" fill="#ffbd2e"/>
+  <circle cx="144" cy="70" r="6" fill="#28c840"/>
+  <text x="400" y="74" text-anchor="middle" font-family="monospace" font-size="11" fill="#888899">NeoMind — LLM Integration Suite</text>
+  <!-- Code lines -->
+  <text x="104" y="120" font-family="monospace" font-size="12" fill="#7c3aed" fill-opacity="0.7">from</text>
+  <text x="138" y="120" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5"> neomind </text>
+  <text x="210" y="120" font-family="monospace" font-size="12" fill="#7c3aed" fill-opacity="0.7">import</text>
+  <text x="258" y="120" font-family="monospace" font-size="12" fill="#3b82f6" fill-opacity="0.6"> LLMPipeline</text>
+  <text x="104" y="145" font-family="monospace" font-size="12" fill="#888899" fill-opacity="0.4"># Initialize RAG pipeline</text>
+  <text x="104" y="170" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">pipeline = </text>
+  <text x="195" y="170" font-family="monospace" font-size="12" fill="#3b82f6" fill-opacity="0.6">LLMPipeline</text>
+  <text x="292" y="170" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">(</text>
+  <text x="120" y="195" font-family="monospace" font-size="12" fill="#3b82f6" fill-opacity="0.5">model</text>
+  <text x="162" y="195" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.4">=</text>
+  <text x="175" y="195" font-family="monospace" font-size="12" fill="#28c840" fill-opacity="0.5">"gpt-4-turbo"</text>
+  <text x="285" y="195" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.4">,</text>
+  <text x="120" y="220" font-family="monospace" font-size="12" fill="#3b82f6" fill-opacity="0.5">rag</text>
+  <text x="148" y="220" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.4">=</text>
+  <text x="160" y="220" font-family="monospace" font-size="12" fill="#ffbd2e" fill-opacity="0.5">True</text>
+  <text x="190" y="220" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.4">,</text>
+  <text x="104" y="245" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">)</text>
+  <text x="104" y="280" font-family="monospace" font-size="12" fill="#888899" fill-opacity="0.4"># Query with context retrieval</text>
+  <text x="104" y="305" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">response = pipeline.</text>
+  <text x="253" y="305" font-family="monospace" font-size="12" fill="#3b82f6" fill-opacity="0.6">query</text>
+  <text x="290" y="305" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">(</text>
+  <text x="120" y="330" font-family="monospace" font-size="12" fill="#28c840" fill-opacity="0.5">"Summarize Q3 revenue trends"</text>
+  <text x="104" y="355" font-family="monospace" font-size="12" fill="#ededed" fill-opacity="0.5">)</text>
+  <!-- Output block -->
+  <rect x="100" y="380" width="600" height="80" rx="8" fill="#3b82f6" fill-opacity="0.05" stroke="#3b82f6" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="116" y="405" font-family="monospace" font-size="11" fill="#3b82f6" fill-opacity="0.5">▸ Output:</text>
+  <text x="116" y="425" font-family="monospace" font-size="11" fill="#ededed" fill-opacity="0.4">Revenue increased 23% YoY driven by enterprise</text>
+  <text x="116" y="445" font-family="monospace" font-size="11" fill="#ededed" fill-opacity="0.4">adoption of automation suite...</text>
+  <!-- Label -->
+  <text x="400" y="520" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555566">Replace: /images/product-neomind.svg</text>
+</svg>
